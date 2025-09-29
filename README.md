@@ -1,0 +1,1 @@
+Our project is Smart Attendance & Class Utilization: a robust, privacy-aware system that automatically marks attendance via classroom cameras, monitors student engagement and movement, and optimizes use of teaching hours by detecting staff absence and recommending productive alternatives.
